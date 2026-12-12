@@ -71,3 +71,7 @@
 ## New roles — 2026-11-13 00:47 UTC
 
 - **RAND**: [Distinguished Chair for Space Defense Policy](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Distinguished-Chair-for-Space-Defense-Policy_R3689) — 3 Locations
+
+## New roles — 2026-12-12 04:46 UTC
+
+- **Recorded Future**: [Senior Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8982774002) — Remote - USA
