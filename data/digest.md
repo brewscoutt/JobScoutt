@@ -75,3 +75,8 @@
 ## New roles — 2026-12-12 04:46 UTC
 
 - **Recorded Future**: [Senior Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8982774002) — Remote - USA
+
+## New roles — 2026-12-18 23:13 UTC
+
+- **RAND**: [Associate China Researcher](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-China-Researcher_R3714) — 3 Locations
+- **RAND**: [Associate Defense Researcher](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-Defense-Researcher_R3715) — 3 Locations
