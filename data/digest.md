@@ -90,3 +90,11 @@
 - **Recorded Future**: [Threat Intelligence Analyst (Vulnerability Analyst)](https://job-boards.greenhouse.io/recordedfuture/jobs/8996316002) — London, UK
 - **RAND**: [Associate Defense Researcher](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-Defense-Researcher_R3719) — 3 Locations
 - **RAND**: [Associate China Researcher](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-China-Researcher_R3718) — 3 Locations
+
+## New roles — 2026-12-22 21:09 UTC
+
+- **Recorded Future**: [Associate Threat Intelligence Analyst (Global Response)](https://job-boards.greenhouse.io/recordedfuture/jobs/8997455002) — London, UK
+- **Recorded Future**: [Associate Threat Intelligence Analyst (Global Response)](https://job-boards.greenhouse.io/recordedfuture/jobs/8997463002) — Singapore
+- **Recorded Future**: [Associate Threat Intelligence Analyst (Global Response)](https://job-boards.greenhouse.io/recordedfuture/jobs/8997464002) — Tokyo, Japan
+- **Recorded Future**: [Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8997119002) — London, UK
+- **Recorded Future**: [Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8997145002) — Canberra, Australia
