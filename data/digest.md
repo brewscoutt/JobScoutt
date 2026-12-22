@@ -80,3 +80,13 @@
 
 - **RAND**: [Associate China Researcher](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-China-Researcher_R3714) — 3 Locations
 - **RAND**: [Associate Defense Researcher](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-Defense-Researcher_R3715) — 3 Locations
+
+## New roles — 2026-12-22 04:51 UTC
+
+- **Recorded Future**: [Associate Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8996306002) — London, UK
+- **Recorded Future**: [Associate Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8996313002) — Tokyo, Japan
+- **Recorded Future**: [Associate Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8996310002) — Singapore
+- **Recorded Future**: [Threat Intelligence Analyst (Cybersecurity Researcher/Reverse Engineer)](https://job-boards.greenhouse.io/recordedfuture/jobs/8996326002) — London, UK
+- **Recorded Future**: [Threat Intelligence Analyst (Vulnerability Analyst)](https://job-boards.greenhouse.io/recordedfuture/jobs/8996316002) — London, UK
+- **RAND**: [Associate Defense Researcher](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-Defense-Researcher_R3719) — 3 Locations
+- **RAND**: [Associate China Researcher](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Associate-China-Researcher_R3718) — 3 Locations
