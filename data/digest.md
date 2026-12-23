@@ -98,3 +98,7 @@
 - **Recorded Future**: [Associate Threat Intelligence Analyst (Global Response)](https://job-boards.greenhouse.io/recordedfuture/jobs/8997464002) — Tokyo, Japan
 - **Recorded Future**: [Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8997119002) — London, UK
 - **Recorded Future**: [Threat Intelligence Analyst](https://job-boards.greenhouse.io/recordedfuture/jobs/8997145002) — Canberra, Australia
+
+## New roles — 2026-12-23 04:00 UTC
+
+- **RAND**: [Research Lead - AI Policy, RAND Center on AI, Security, and Technology (CAST)](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Research-Lead---AI-Policy--RAND-Center-on-AI--Security--and-Technology--CAST-_R3721) — 5 Locations
