@@ -102,3 +102,8 @@
 ## New roles — 2026-12-23 04:00 UTC
 
 - **RAND**: [Research Lead - AI Policy, RAND Center on AI, Security, and Technology (CAST)](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Washington-DC-DC-Metro-Area/Research-Lead---AI-Policy--RAND-Center-on-AI--Security--and-Technology--CAST-_R3721) — 5 Locations
+
+## New roles — 2026-12-23 23:54 UTC
+
+- **RAND**: [Aeronautical Engineer - Aircraft Systems, Simulation, and Policy Analysis](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/Aeronautical-Engineer---Aircraft-Systems--Simulation--and-Policy-Analysis_R3724) — 3 Locations
+- **RAND**: [Astronautical Engineer - Space Systems, Simulation, and Policy Analysis](https://rand.wd5.myworkdayjobs.com/External_Career_Site/job/Santa-Monica-CA-Greater-Los-Angeles-Area/Astronautical-Engineer---Space-Systems--Simulation--and-Policy-Analysis_R3723) — Santa Monica, CA (Greater Los Angeles Area)
